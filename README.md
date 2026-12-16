@@ -24,7 +24,7 @@ Use the Universal Online Installer from here
 
 https://dl.espressif.com/dl/esp-idf/?idf=4.4
 
-Run ad keep all the defaults. I ended up with v5.5.6 of the ESP-IDF
+Run and keep all the defaults. I ended up with v5.5.6 of the ESP-IDF
 
 ### Build code
 You will need the sdkconfig.defaults file from this repo.
@@ -34,6 +34,7 @@ idf.py set-target esp32s3
 idf.py build
 
 If you get errors about binary not fitting you need the sdkconfig.defaults file.
+
 This will flash the code to your dial. Change the COM port number to match your system. Device manager is your friend here.
 
 idf.py -p COM11 flash 
