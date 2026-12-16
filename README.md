@@ -17,8 +17,28 @@ https://espressif.github.io/esptool-js/
 Or you will slightly brick your M5Stack Dial. The device sits in a bootloop and the USB serial comes and goes.
 To escape this remove the USB cable. Hold down the reset button in the middle of the bottom sticker (fiddly), sert the USB cable and keep holding the reset button for 5 seconds.
 
+## How to build source
 
-## How to use example
+### Install Build environment (windows)
+Use the Universal Online Installer from here
+
+https://dl.espressif.com/dl/esp-idf/?idf=4.4
+
+Run ad keep all the defaults. I ended up with v5.5.6 of the ESP-IDF
+
+### Build code
+You will need the sdkconfig.defaults file from this repo.
+Start the ESP-IDF 5.5 Powershell and cd to this repo base direcetory
+
+idf.py set-target esp32s3
+idf.py build
+
+If you get errors about binary not fitting you need the sdkconfig.defaults file.
+This will flash the code to your dial. Change the COM port number to match your system. Device manager is your friend here.
+
+idf.py -p COM11 flash 
+
+## general info
 
 Follow detailed instructions provided specifically for this example.
 
@@ -49,6 +69,7 @@ For more information on structure and contents of ESP-IDF projects, please refer
 
 Please use the following feedback channels:
 
+* For issues with the Dial code your could try raising an issue here https://github.com/marcr1230/qmx-dial/issues
 * For technical queries, go to the [esp32.com](https://esp32.com/) forum
 * For a feature request or bug report, create a [GitHub issue](https://github.com/espressif/esp-idf/issues)
 
