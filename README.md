@@ -3,9 +3,20 @@
 
 # QMX-DIAL
 
+## How to flash the DIAL
+Get the latest bin file from the releases page
+https://github.com/marcr1230/qmx-dial/releases
 
+The binary can be loaded to the dial via a browser ( load from address 0x0)
 
-(See the README.md file in the upper level 'examples' directory for more information about examples.)
+The tool to load is at:
+https://espressif.github.io/esptool-js/
+
+!!!! MAKE SURE YOU SET THE LOAD ADDRESS to 0x000000 BEFORE HITTING THE PROGRAM BUTTON !!!!
+
+Or you will slightly brick your M5Stack Dial. The device sits in a bootloop and the USB serial comes and goes.
+To escape this remove the USB cable. Hold down the reset button in the middle of the bottom sticker (fiddly), sert the USB cable and keep holding the reset button for 5 seconds.
+
 
 ## How to use example
 
